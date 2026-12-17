@@ -8,10 +8,10 @@ app = Flask(__name__)
 @dataclass
 class Artist:
     name: str
-    title: str
     description: Optional[str]
     year: int
     statement: str
+    title: str = 'Untitled'
 
     @property
     def slug(self):
@@ -42,7 +42,6 @@ ARTISTS = [
     ),
     Artist(
         name='Juliana Montes De Oca',
-        title='',
         description='',
         year=2026,
         statement=''
@@ -56,7 +55,6 @@ ARTISTS = [
     ),
     Artist(
         name='Huan Chen',
-        title='',
         description='',
         year=2026,
         statement=''
@@ -64,10 +62,10 @@ ARTISTS = [
 ]
 
 @app.route('/')
-def hello_world():  # put application's code here
-    return 'Mannequin Studio'
+def index():
+    return render_template('index.html', artists=ARTISTS)
 
-@app.route('/<artist_slug>')
+@app.route('/<artist_slug>/')
 def artist_statement(artist_slug: str):
 
     for artist in ARTISTS:
