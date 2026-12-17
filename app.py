@@ -31,14 +31,40 @@ ARTISTS = [
         title='Ukii',
         description='Performance and video with cinematography by Jennifer Lawint',
         year=2026,
-        statement=''
+        statement="""Ukii
+2026, video installation, 4:40
+Content warning: sexual violence, dismemberment, digital nudity.
+Support: Multicultural Women Against Rape call 416-597-8808.
+
+Ukii is a cyborg puppet twin looping through birth-and-self-cannibalization cycles within their own uterus. Ukii performs a butoh dance score via kinetic, sonic, and biosensor signals from their human.
+
+[Japanese dance-theatre Butoh 舞踏] + [Rokoko, Unreal, MetaHuman, MaxMSP, KeenFace, bioMECI The Source] + [Self, Other, Pleasure, Survival]
+
+Score:
+1. Blow into your skin until the outermost stratum bubbles up off your flesh, into a sac
+2. Blow into your limbs until your muscles melt and fill the sac with fluid to swim in
+3. Blow into your torso until your heart unknots and your intestines untangle
+4. Blow into your head until your brain wrinkles smooth over and your skull cracks into seven
+5. Blow until your body sac pops, into beginning again
+
+Ukii is in creation with support from Charles Street Video, Collective Intent, GeniusXR, and York University n-D :: StudioLab.
+
+Mitsuko Noguchi is an intermedia performance artist exploring (dis)embodiment through cyber limbs and somatic impulses.
+www.mitsukonoguchi.com
+@ukii.cybertwiin"""
     ),
     Artist(
         name='Elabi Corvus',
         title='Unbodied',
         description= 'Oil, ink, image transfer on canvas',
         year=2026,
-        statement=''
+        statement="""I decided I wanted to attempt painting a self-portrait of my body as reference, not visually, but from the energy I felt under my skin. While painting, instead of looking back and forth to a visual reference, I'd close my eyes and center myself on my chest and feel the flow of blood along with the weight of muscle and fat being contained by my own skin.
+
+The painting, unbodied, is a capture of how I perceive myself through feeling without touch. I wanted to communicate this touchless sense with the texture of the painting, letting the viewers see the hundreds of grooves and swirls of clear gel taking the place of skin. The choice of the colour red is to trigger the unavoidable association with skinless flesh. It's like an x-ray to my inner.
+
+The head of my figure is starkly flat compared to the flesh below it; this contrast was to represent the coolness of the mind, the world's most complicated machine. One is organic, forgivable and forgiving meat. My skull, however, is calculated, jolly, lopsided, and sedimentary.
+
+Making this work let me interact with painting as a medium of connecting with my own body, as I’ve recently been faced with multiple mind-body connection-based health problems. This piece was my couples therapy for the two; I let them talk it out and hear each other's side."""
     ),
     Artist(
         name='Juliana Montes De Oca',
@@ -55,9 +81,14 @@ ARTISTS = [
     ),
     Artist(
         name='Huan Chen',
-        description='',
+        description='Blue oyster mushroom, cardboard, straws, ceramic readymade teapot',
         year=2026,
-        statement=''
+        statement="""This sculpture asks what is the body in the ritual of serving and drinking tea. The dialogue between a ceramic teapot and a live blue oyster mushroom asks how their intersection conveys meaning through their form and materiality.
+
+Huan Chen is a Chinese-Canadian visual artist who is interested in bridging art and science. Inspired by fungi, her recent works reflect upon the importance of natural and cultural conservation. She received her BFA in Art and Art History from University of Toronto and Sheridan College, and is currently pursuing her MFA at OCAD University.
+
+huanchenart@gmail.com
+@huanchenart on instagram"""
     ),
 ]
 
