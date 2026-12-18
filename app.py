@@ -15,6 +15,8 @@ class Artist:
 
     @property
     def slug(self):
+        if "jing han" in self.name.lower():
+            return "jing-han-yan"
         return self.name.replace(' ', '-').lower()
 
 
