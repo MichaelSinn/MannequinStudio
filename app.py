@@ -22,17 +22,17 @@ ARTISTS = [
     Artist(
         name='Abbey Richens',
         title='Cyber Mermaid',
-        description='Performance and video',
+        description='Performance and video with cinematography by Jennifer Lawint',
         year=2026,
         statement='Using dance, visual/digital art, and community building my practice is rooted in my multi faceted nature. My work explores the intersections of the body, technology, and eco-feminism—often drawing on water as both subject and metaphor. I am curious about how the digital shapes our emotional and physical states, myths and folktales, somatic care practices, and movement into the visual and film.'
     ),
     Artist(
         name='Mitsuko Noguchi',
         title='Ukii',
-        description='Performance and video with cinematography by Jennifer Lawint',
+        description='Performance and video',
         year=2026,
         statement="""Ukii
-2026, video installation, 4:40
+video installation, 4:40
 Content warning: sexual violence, dismemberment, digital nudity.
 Support: Multicultural Women Against Rape call 416-597-8808.
 
