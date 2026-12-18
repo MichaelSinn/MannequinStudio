@@ -24,7 +24,7 @@ ARTISTS = [
         title='Cyber Mermaid',
         description='Performance and video',
         year=2026,
-        statement=''
+        statement='Using dance, visual/digital art, and community building my practice is rooted in my multi faceted nature. My work explores the intersections of the body, technology, and eco-feminism—often drawing on water as both subject and metaphor. I am curious about how the digital shapes our emotional and physical states, myths and folktales, somatic care practices, and movement into the visual and film.'
     ),
     Artist(
         name='Mitsuko Noguchi',
@@ -64,7 +64,9 @@ The painting, unbodied, is a capture of how I perceive myself through feeling wi
 
 The head of my figure is starkly flat compared to the flesh below it; this contrast was to represent the coolness of the mind, the world's most complicated machine. One is organic, forgivable and forgiving meat. My skull, however, is calculated, jolly, lopsided, and sedimentary.
 
-Making this work let me interact with painting as a medium of connecting with my own body, as I’ve recently been faced with multiple mind-body connection-based health problems. This piece was my couples therapy for the two; I let them talk it out and hear each other's side."""
+Making this work let me interact with painting as a medium of connecting with my own body, as I’ve recently been faced with multiple mind-body connection-based health problems. This piece was my couples therapy for the two; I let them talk it out and hear each other's side.
+
+@elabicorvus"""
     ),
     Artist(
         name='Juliana Montes De Oca',
