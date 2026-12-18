@@ -79,7 +79,7 @@ Making this work let me interact with painting as a medium of connecting with my
         title='Untitled (Masking and Presenting)',
         description='',
         year=2023,
-        statement=''
+        statement="""Jing Han's art is conversation with body, space, and memory. They are a multi-media artist, working with both fine arts and craft techniques to create sculpture-based work. The works exist to be monumental and strange, begging its viewers for attention in a visually oversaturated world. Their methodology and work are heavily informed by the materials used and their properties, reclaiming the relationship between human autonomy and industrial labour. Much like a production line, each step of their art making process is streamlined to ultimately relay something extremely personal and individualistic."""
     ),
     Artist(
         name='Huan Chen',
