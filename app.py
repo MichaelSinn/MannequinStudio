@@ -32,7 +32,7 @@ ARTISTS = [
         description='Performance and video',
         year=2026,
         statement="""Ukii
-video installation, 4:40
+Video installation, 4:40
 Content warning: sexual violence, dismemberment, digital nudity.
 Support: Multicultural Women Against Rape call 416-597-8808.
 
