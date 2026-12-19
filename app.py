@@ -74,7 +74,11 @@ Making this work let me interact with painting as a medium of connecting with my
         name='Juliana Montes De Oca',
         description='',
         year=2026,
-        statement=''
+        statement="""Juliana Montes de Oca (2001) is a Costa Rican fine artist and illustrator living in Toronto, Ontario. 
+
+She specializes in oil, graphite, and oil pastel, and is currently very inspired by the natural landscape, organic patterns, and everyday objects. She explores portraiture, still life, landscape, and abstract subjects, painting from life and imagination and merging the two often, as methods for observation, presence, and integration.
+
+Juliana’s current practice is primarily concerned with finding ways of accessing, translating, and communicating subjective lived experiences and internal processes onto the visual medium."""
     ),
     Artist(
         name='Jing Han Yang',
